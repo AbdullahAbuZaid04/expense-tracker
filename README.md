@@ -21,7 +21,7 @@ A simple and efficient React application to track your daily expenses and income
 1. تحميل المشروع:
 
 ```bash
-git clone https://github.com/AbdullahAbuZaid04/expense-tracker.git
+git clone https://github.com/abdullahmabuzaid/expense-tracker.git
 ```
 
 2. تثبيت المكتبات:
